@@ -32,3 +32,26 @@ The model is trained using the Sentiment140 dataset and deployed using Streamlit
 
 
 ## 📂 Project Structure
+Twitter-Sentiment-Analysis-LSTM
+
+│
+├── app.py
+│
+├── model/
+│ ├── sentiment_lstm.h5
+│ └── tokenizer.pkl
+│
+├── assets/
+│ └── logo.png
+│
+├── requirements.txt
+│
+├── train.py
+│
+├── predict.py
+│
+├── test_dataset.py
+│
+├── README.md
+│
+└── .gitignore
